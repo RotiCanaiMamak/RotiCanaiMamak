@@ -1,20 +1,20 @@
 # Hi, I'm Tong Zi Chen 👋
 
 🎓 **Computer Science Student | Interactive Software Technology**  
-🎮 **Game Development | Software Development | Software Architecture | Artificial Intelligence**  
+🎮 **Game Development | Full Stack Development | Software Architecture | Artificial Intelligence**  
 📍 Malaysia
 
-I'm a Computer Science student at **Tunku Abdul Rahman University of Management and Technology (TAR UMT)**, specializing in **Interactive Software Technology**. I have experience in **Unity**, **C#**, **C++**, **Java**, **Python** and **AI development**. Seeking an internship to apply technical creative skills in a professional environment.
+I'm a Computer Science student at **Tunku Abdul Rahman University of Management and Technology (TAR UMT)**, specializing in **Interactive Software Technology**. I have experience in **Unity**, **C#**, **C++**, **Java**, **Python**, **Angular**, **ASP.NET Core** and **AI development**. Seeking an internship to apply technical creative skills in a professional environment.
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 Bachelor of Computer Science (Honours) in **Interactive Software Technology**
+- 🎓 Bachelor of Computer Science (Honours) (Interactive Software Technology)
 - 📊 CGPA: **3.8436**
 - 🎮 Interested in **Game Development & Interactive Software**
 - 🤖 Interested in **Artificial Intelligence & Computer Vision**
-- 🖥️ Interested in **Software Development & Architecture Design**
+- 🖥️ Interested in **Full Stack Development & Architecture Design**
 - 🧠 Enjoy solving problems involving algorithms, systems, and gameplay mechanics
 - 🌱 Currently expanding my skills through academic and personal projects
 
@@ -129,6 +129,7 @@ Relevant coursework:
 # 🌱 Currently Learning
 
 - Advanced Unity & Game Development
+- Full Stack Development
 - Artificial Intelligence & Computer Vision
 - Game AI
 - Software Architecture & Design
@@ -149,6 +150,7 @@ Relevant coursework:
 I'm currently looking for **internship opportunities** in:
 
 - Game Development
+- Full Stack Development
 - Software Development
 - Artificial Intelligence
 - Application Development
