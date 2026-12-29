@@ -24,7 +24,7 @@ I'm a Computer Science student at **Tunku Abdul Rahman University of Management 
 
 ### Programming Skills
 
-[![My Skills](https://skillicons.dev/icons?i=cpp,cs,python,java,dart,flutter,html,oracle,angular)](https://skillicons.dev) 
+[![My Skills](https://skillicons.dev/icons?i=cpp,cs,python,java,dart,flutter,html,angular)](https://skillicons.dev) 
 
 `ASP.NET Core`
 
